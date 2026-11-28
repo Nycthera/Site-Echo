@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "siteecho",
+  "ingredients": [
+    {
+      "item": "siteecho:reinforced_tile"
+    },
+    {
+      "item": "minecraft:iron_bars"
+    }
+  ],
+  "result": {
+    "item": "siteecho:vent_panel",
+    "count": 2
+  }
+}

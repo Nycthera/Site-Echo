@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "siteecho",
+  "ingredients": [
+    {
+      "item": "siteecho:reinforced_tile"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    }
+  ],
+  "result": {
+    "item": "siteecho:sigil_floor",
+    "count": 1
+  }
+}

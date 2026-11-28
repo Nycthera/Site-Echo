@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "siteecho",
+  "ingredients": [
+    {
+      "item": "siteecho:containment_panel"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    }
+  ],
+  "result": {
+    "item": "siteecho:emergency_lamp",
+    "count": 1
+  }
+}

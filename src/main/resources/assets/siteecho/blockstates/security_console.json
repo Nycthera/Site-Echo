@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "siteecho:block/security_console",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "siteecho:block/security_console",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "siteecho:block/security_console",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "siteecho:block/security_console",
+      "y": 270
+    }
+  }
+}

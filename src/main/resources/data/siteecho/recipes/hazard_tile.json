@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "siteecho",
+  "ingredients": [
+    {
+      "item": "siteecho:reinforced_tile"
+    },
+    {
+      "item": "minecraft:yellow_dye"
+    },
+    {
+      "item": "minecraft:black_dye"
+    }
+  ],
+  "result": {
+    "item": "siteecho:hazard_tile",
+    "count": 2
+  }
+}

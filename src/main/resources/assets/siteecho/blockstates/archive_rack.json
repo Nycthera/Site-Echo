@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "siteecho:block/archive_rack"
+    }
+  }
+}

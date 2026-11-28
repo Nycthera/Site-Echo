@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "siteecho",
+  "ingredients": [
+    {
+      "item": "siteecho:reinforced_tile"
+    },
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:chest"
+    }
+  ],
+  "result": {
+    "item": "siteecho:archive_rack",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+.gradle/
+build/
+run/
+run-gametest/
+logs/
+bin/
+out/
+.idea/
+.vscode/
+*.iml
+*.DS_Store
+libs/*.jar
+**/__pycache__/

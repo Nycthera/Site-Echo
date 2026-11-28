@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "siteecho:block/emergency_lamp"
+    }
+  }
+}

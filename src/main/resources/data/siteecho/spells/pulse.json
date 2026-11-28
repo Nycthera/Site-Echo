@@ -1,0 +1,7 @@
+{
+  "resonance_cost": 20,
+  "dissonance_cost": 8,
+  "radius": 12,
+  "duration_ticks": 100,
+  "cooldown_ticks": 80
+}

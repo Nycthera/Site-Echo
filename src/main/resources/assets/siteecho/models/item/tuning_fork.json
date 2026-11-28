@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "siteecho:item/tuning_fork"
+  }
+}

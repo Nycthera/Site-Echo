@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "siteecho:site_keycard",
+    {"id": "csscp:keycard_0", "required": false},
+    {"id": "csscp:keycard_1", "required": false},
+    {"id": "csscp:keycard_2", "required": false},
+    {"id": "csscp:keycard_3", "required": false},
+    {"id": "csscp:keycard_4", "required": false},
+    {"id": "csscp:keycard_5", "required": false},
+    {"id": "csscp:keycard_6", "required": false},
+    {"id": "csscp:keycard_omni", "required": false}
+  ]
+}

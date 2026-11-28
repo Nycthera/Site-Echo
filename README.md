@@ -1,6 +1,6 @@
 # Site Echo: The Hollow Signal
 
-A short, self-contained containment story for **Minecraft Java 1.20.1, Forge 47.4.28, Java 17**. The story begins when a player runs `/siteecho start` in the Overworld. The command builds a facility within a 27 × 31 footprint east of the player. Choose dry, flat ground with a clear area to the east.
+A horror-story mod for **Minecraft Java 1.20.1, Forge 47.4.28, Java 17**. The current playable prototype starts when a player runs `/siteecho start` in the Overworld. The command builds a facility within a 27 × 31 footprint east of the player. Choose dry, flat ground with a clear area to the east. The planned story opening begins in a forest and leads to Relay Nine; see the design plan and roadmap for current scope.
 
 ## Play
 
@@ -17,11 +17,11 @@ The facility, journal, keycard, console, core, weapon, textures, and 3D block mo
 
 Find the Tuning Fork in the archive chest of newly created sites, or craft it using two iron ingots and one amethyst shard in any arrangement. Right-click it to cast Pulse, revealing nearby living creatures for five seconds. Each cast costs 20 Resonance and adds 8 Dissonance. Stand on a Sigil Floor or near the Site Echo core to restore Resonance; darkness slowly increases Dissonance and light reduces it. Craft a Sigil Floor from a Reinforced Tile, an amethyst shard, and glowstone dust in any arrangement. The meters appear after the first successful cast and can be disabled in `siteecho-client.toml`. The Codex explains Pulse after it is learned.
 
-Pulse's cost, range, duration and cooldown can be changed with a datapack using `data/siteecho/spells/pulse.json`; values outside safe limits fall back to defaults. Dissonance currently tracks the cost and environment. Hallucinations, noise-sensitive AI, Hush, Static Lance and the custom boss remain future work.
+Pulse's cost, range, duration and cooldown can be changed with a datapack using `data/siteecho/spells/pulse.json`; values outside safe limits fall back to defaults. Dissonance currently tracks the cost and environment. Hallucinations, noise-sensitive AI, Hush, Static Lance and the custom boss remain future work. The current breach enemy is a Vindicator placeholder.
 
 ## Build
 
-The project uses the Gradle **8.8** wrapper and Java 17. The VS Code workspace settings select both the wrapper and the installed Homebrew Java 17 JDK for Gradle imports. If VS Code still shows an old import error after a settings change, restart the Gradle extension when prompted, then run **Java: Reload Projects** from the Command Palette. The Java 17 path in `.vscode/settings.json` is specific to this Mac; update it if using another computer.
+The project uses the Gradle **8.8** wrapper and Java 17. Open the project as a Gradle project in your IDE and select a Java 17 JDK for Gradle imports.
 
 This source uses ForgeGradle 6 and includes the Gradle wrapper from the official Forge 1.20.1–47.4.28 MDK. With Java 17 installed, run `./gradlew runClient` to launch a Minecraft test instance with the mod loaded. Run `./gradlew build` to create `build/libs/siteecho-1.0.0.jar`, which can be copied into a Forge 1.20.1 instance's `mods` directory. `python3 tools/generate_assets.py` regenerates the checked-in PNG textures and model JSON.
 
@@ -31,9 +31,16 @@ Development follows the root Master Design Plan in roadmap order. [Roadmap statu
 
 Run `./gradlew check build` for the build and unit/asset checks, and `./gradlew runGameTestServer` for dedicated structure/lifecycle tests. `python3 tools/check_java.py` can compile against cached Forge libraries and run the same logic/NBT check bodies when Gradle cannot start; it does not create a release JAR.
 
-## Testing the update
+## Development checks
 
-Restart with `./gradlew runClient`. Existing blocks receive the rendering fix; create a new world and run `/siteecho start` to see the expanded facility. See [the playtest checklist](docs/PLAYTEST.md) for rendering, collision, story and structure checks.
+Run `./gradlew check build` for unit and asset checks, and `./gradlew runGameTestServer` for dedicated structure/lifecycle tests. For manual testing, launch `./gradlew runClient` and use a disposable world. See [the playtest checklist](docs/PLAYTEST.md) for rendering, collision, story and structure checks.
+
+## Guides and roadmap
+
+- [How to write Minecraft mods](HOW_TO_WRITE_MINECRAFT_MODS.md) — a general beginner-to-release guide.
+- [Minecraft mod code guide](MINECRAFT_MOD_CODE_GUIDE.md) — explains the Forge Java code and this project's architecture.
+- [Master design plan](Site%20Echo%20The%20Hollow%20Signal%20%E2%80%93%20Master%20Design%20Plan.md) — story, systems, and feature design.
+- [Roadmap and implementation status](docs/ROADMAP_STATUS.md) — implemented work, evidence, planned milestones, and exit criteria.
 
 ## Optional SCP integration
 
